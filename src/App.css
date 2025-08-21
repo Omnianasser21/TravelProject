@@ -1,0 +1,22 @@
+html, body {
+  overflow-x: hidden;
+}
+
+ .navbar-brand{
+    font-family: cursive;
+}
+.nav-link:hover {
+  color: blue !important;
+}
+.fa-brands:hover{
+
+ color: rgb(186, 186, 223) !important;
+}
+.slick-slide img {
+  display: block;
+  height: 100vh;
+  object-fit: cover;
+}
+footer{
+  background-color: rgba(84, 166, 233, 0.678);
+}
